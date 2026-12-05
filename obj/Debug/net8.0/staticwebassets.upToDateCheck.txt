@@ -1,0 +1,10 @@
+wwwroot\css\app.css
+wwwroot\index.html
+wwwroot\js\admin.js
+wwwroot\js\app.js
+wwwroot\js\common.js
+wwwroot\js\core.js
+wwwroot\js\director.js
+wwwroot\js\i18n.js
+wwwroot\js\student.js
+wwwroot\js\teacher.js
